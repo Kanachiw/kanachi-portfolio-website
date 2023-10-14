@@ -1,0 +1,2 @@
+module "*.pdf"
+module "*.mov"
