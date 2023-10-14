@@ -1,3 +1,3 @@
 *.pack
+*.mov
 node_modules/
-temp/
